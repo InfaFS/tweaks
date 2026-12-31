@@ -1,0 +1,53 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#12A150",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Shows wired headphones as EarPods on iOS 15, with their name and Apple's own symbol, instead of the generic “Headphones”.\n\n**Features**\n\n- Name and symbol in the bar of the volume buttons\n- Name and symbol in the Control Center volume, also when expanded\n- A panel in Settings to turn it on or off and respring\n\nAirPods, other Bluetooth headphones and the speaker stay the same.\n\n**Limitations**\n\n- The headphone jack does not say what is connected, so anything plugged into it is shown as EarPods.\n- The AirPlay button and the list of outputs may still say “Headphones” in some places."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS",
+          "text": "15 (tested on 15.8.8)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Device",
+          "text": "arm64 (tested on iPhone 6s)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak",
+          "text": "Rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "License",
+          "text": "MIT"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source code",
+          "action": "https://github.com/InfaFS/EarPodsRevival"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Report a problem",
+          "action": "https://github.com/InfaFS/EarPodsRevival/issues"
+        }
+      ]
+    }
+  ]
+}

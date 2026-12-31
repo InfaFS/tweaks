@@ -17,7 +17,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Replaces the airplane mode icon in the status bar with your own text.\n\n**Features**\n\n- Shows any text you want while airplane mode is on\n- Follows the style of the rest of the status bar\n- A panel in Settings to turn it on or off, change the text and respring\n\nLeave the text empty to keep the airplane. Short texts work best. Respring to apply the changes.\n\nThe Control Center button is not changed. The image above is an illustration."
+          "markdown": "Replaces the airplane mode icon with your own text in the status bar, and with any system symbol in Control Center and Settings.\n\n**Features**\n\n- Shows any text you want while airplane mode is on\n- Adjustable space on each side of the text\n- Renames airplane mode to “*your text* Mode” in Control Center and Settings\n- Changes the icon in Control Center and Settings, chosen from the symbols included in iOS, and the color behind it in Settings\n- An option for iPhone X style status bars, where there is less room\n\nLeave the text empty to keep the original texts, or choose the airplane in the icon list to keep the icon. Short texts work best. Respring to apply the changes.\n\nThe image above is an illustration."
         },
         {
           "class": "DepictionSeparatorView"
