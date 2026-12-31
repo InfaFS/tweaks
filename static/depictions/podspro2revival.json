@@ -1,0 +1,33 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#2F7CF6",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Brings AirPods Pro 2 support to iOS 15 by making the system treat them as first-generation AirPods Pro.\n\n**Features**\n\n- Pop-up when you open the case\n- Battery levels\n- Noise controls from iOS\n- AirPods Pro icon on the volume bar and in the status bar\n\nThe stem gestures keep working. There is nothing to configure.\n\n**Limitations**\n\n- The pop-up shows the Pro 1 animation.\n- Features exclusive to Pro 2 are not added.\n\n**After installing**\n\nBluetooth drops for a few seconds. Respring to load the status bar icon. If the AirPods still look generic, forget them in Settings and pair again."
+        },
+        { "class": "DepictionSeparatorView" },
+        { "class": "DepictionTableTextView", "title": "iOS", "text": "15 (tested on 15.8.8)" },
+        { "class": "DepictionTableTextView", "title": "Device", "text": "arm64 (tested on iPhone 6s)" },
+        { "class": "DepictionTableTextView", "title": "Jailbreak", "text": "Rootless" },
+        { "class": "DepictionTableTextView", "title": "License", "text": "MIT" },
+        { "class": "DepictionSeparatorView" },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source code",
+          "action": "https://github.com/InfaFS/PodsPro2Revival"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Report a problem",
+          "action": "https://github.com/InfaFS/PodsPro2Revival/issues"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+name: Publish
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Build and deploy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq --no-install-recommends dpkg-dev apt-utils
+
+      - name: Download packages from GitHub releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p debs
+          while read -r source; do
+            [ -n "$source" ] || continue
+            urls=$(gh api --paginate "repos/$source/releases" \
+              --jq '.[] | select(.draft or .prerelease | not) | .assets[].browser_download_url | select(endswith(".deb"))')
+            for url in $urls; do
+              curl -fsSL --retry 3 --output-dir debs -O "$url"
+            done
+          done < sources.txt
+
+      - name: Build repository
+        run: ./build.sh debs public
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+      - uses: actions/deploy-pages@v5
+        id: deploy
