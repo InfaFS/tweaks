@@ -1,0 +1,61 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#F57C00",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionImageView",
+          "URL": "https://infafs.github.io/tweaks/previews/airplanetext.png",
+          "width": 320,
+          "height": 179,
+          "cornerRadius": 12,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Replaces the airplane mode icon in the status bar with your own text.\n\n**Features**\n\n- Shows any text you want while airplane mode is on\n- Follows the style of the rest of the status bar\n- A panel in Settings to turn it on or off, change the text and respring\n\nLeave the text empty to keep the airplane. Short texts work best. Respring to apply the changes.\n\nThe Control Center button is not changed. The image above is an illustration."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS",
+          "text": "15 (tested on 15.8.8)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Device",
+          "text": "arm64 (tested on iPhone 6s)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak",
+          "text": "Rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "License",
+          "text": "MIT"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source code",
+          "action": "https://github.com/InfaFS/AirplaneText"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Report a problem",
+          "action": "https://github.com/InfaFS/AirplaneText/issues"
+        }
+      ]
+    }
+  ]
+}
