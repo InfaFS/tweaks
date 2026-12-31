@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Shows wired headphones as EarPods on iOS 15, with their name and Apple's own symbol, instead of the generic “Headphones”.\n\n**Features**\n\n- Name and symbol in the bar of the volume buttons\n- Name and symbol in the Control Center volume, also when expanded\n- Icon in the status bar or in Control Center, wherever iOS shows the one of Bluetooth headphones\n- A panel in Settings to turn it on or off and respring\n\nAirPods, other Bluetooth headphones and the speaker stay the same.\n\n**Limitations**\n\n- The headphone jack does not say what is connected, so anything plugged into it is shown as EarPods.\n- The AirPlay button and the list of outputs may still say “Headphones” in some places."
+          "markdown": "Shows wired headphones as EarPods on iOS 15, with their name and Apple's own symbol, instead of the generic “Headphones”.\n\n**Features**\n\n- Name and symbol in the bar of the volume buttons\n- Name and symbol in the Control Center volume, also when expanded\n- Name and symbol in the AirPlay button and its list of outputs, in Control Center, the lock screen, Apple Music and Podcasts\n- Icon in the status bar or in Control Center, wherever iOS shows the one of Bluetooth headphones\n- A panel in Settings to turn it on or off and respring\n\nAirPods, other Bluetooth headphones and the speaker stay the same.\n\n**Limitations**\n\n- The headphone jack does not say what is connected, so anything plugged into it is shown as EarPods.\n- Apps that draw their own list of outputs may still say “Headphones”."
         },
         {
           "class": "DepictionSeparatorView"
